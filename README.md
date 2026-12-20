@@ -43,6 +43,7 @@ BI analyst with an MS in Business Analytics (Supply Chain Analytics) from Arizon
 
 | Project | What it does | Stack |
 |---|---|---|
+| [AI-Powered A/B Test Results Explainer](https://github.com/PatelKaran22/ai-powered-ab-test-results-explainer) | Python runs the A/B test stats, a local LLM explains the results in plain English, and guardrails check every answer | Python, Ollama, LLM guardrails |
 | [Zomato AI Data Pipeline](https://github.com/PatelKaran22/zomato-ai-data-pipeline) | Loads about 10M orders into Snowflake, models them in dbt, and tags reviews with a local LLM on a daily Airflow schedule | S3, Snowflake, dbt, Airflow, Ollama |
 | [Customer Churn Analytics](https://github.com/PatelKaran22/customer-churn-analytics) | Flags 687 high-risk bank customers holding $65M with a Spark random forest (0.864 ROC-AUC) | Databricks, PySpark, MLlib, MLflow |
 | [Marketing A/B Test Analysis](https://github.com/PatelKaran22/marketing-ab-test-analysis) | Tested an ad campaign against a PSA control across 588,101 users and found a 43% relative lift (2.55% vs. 1.79%, p < 0.001) | Jupyter, Tableau |
