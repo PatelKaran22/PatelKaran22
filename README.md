@@ -4,12 +4,9 @@
 
 BI analyst with an MS in Business Analytics (Supply Chain Analytics) from Arizona State University. Most of my work comes down to comparing expected and actual numbers and finding out why they don't match.
 
-- 📊 **BI & reporting:** Power BI (DAX, Power Query), Tableau, and Excel (pivot tables, VBA macros) for claims dashboards at Acumen and cost variance reports at Steelcase
-- 🧮 **SQL & Python:** T-SQL, PostgreSQL, and Spark SQL for analysis, with pandas and PySpark for cleaning data and building features
-- 🏗️ **Data engineering:** Snowflake, dbt, Databricks, Airflow, and Alteryx to build pipelines with automated data quality tests
-- 📐 **Analysis:** variance and actual-to-expected analysis, financial modeling, AR aging, and root cause work with DMAIC
-- 🧪 **Experimentation:** A/B testing with two-sample Z-tests, confidence intervals, and practical significance checks, then turning lift into a spend decision
-- 🤖 **AI in my workflow:** local LLMs (Ollama) for review tagging, text-to-SQL, a RAG chat app over customer reviews, and an AI explainer for A/B test results, plus Claude and ChatGPT for DAX and SQL
+- 📊 Built claims dashboards at Acumen Fiscal Agent that cut Days to Bill by 26%
+- 🏭 Built a fabric yardage model at Steelcase that got most estimates within ±10% of actual production usage
+- 🤖 Bringing AI into analytics: local LLMs for review tagging, text-to-SQL, and an AI explainer for A/B test results
 - 🌱 Currently learning: AI agents that automate analytics workflows
 - 📫 Open to BI, data, and supply chain analyst roles
 
@@ -72,13 +69,13 @@ BI analyst with an MS in Business Analytics (Supply Chain Analytics) from Arizon
 
 ### 🧠 My Skill Set
 
-- 📊 **BI & Reporting:** KPI & Metric Definition · Dashboard Design · Business Intelligence Reporting · Executive Reporting · Data Storytelling
-- 🧪 **Experimentation & Analytics:** A/B Testing · Experiment Validation · Hypothesis Testing · Cohort Analysis · Customer Segmentation · Funnel & Conversion Analysis · Retention & Churn · Forecasting · Demand Forecasting · Anomaly Detection · Root Cause Analysis · Unit Economics
-- 🏗️ **Analytics & Data Engineering:** Analytics Engineering · dbt Modeling & Testing · Semantic Layer & Governed Metrics · Data Modeling · Star Schema Design · ETL / ELT Pipelines · Spark Distributed Processing · Medallion Architecture · Workflow Orchestration · Stored Procedures · Change Data Capture · Source-to-Target Mapping · Joins & CTEs · Event Logging & Instrumentation · Internal Data Apps
-- ✅ **Data Quality & Governance:** Data Validation · Data Contracts · Data Observability & SLAs · Data Profiling & Cleansing · Data Governance · Data Privacy & GDPR · Master Data Management · Row-Level Security
-- 💼 **Domain Analytics:** GL Reconciliation · AP Audit Analytics · SaaS Revenue Metrics (ARR, NRR) · Advertising Spend & Billing Reconciliation · Asset Maintenance & Work Orders · Salesforce & CRM Analytics · Inventory Optimization · Process Mining · Credit Risk Analytics
-- 🤖 **AI:** AI Agents for Data Quality · LLM Text Classification · Prompt Engineering · AI-Assisted Development
-- 🤝 **Business:** Requirements Gathering · Stakeholder Management · Mentoring & Enablement
+- 📊 **Analytics:** KPI Definition · Dashboard Design · Executive Reporting · Data Storytelling · Root Cause Analysis
+- 🧪 **Experimentation:** A/B Testing · Hypothesis Testing · Cohort & Funnel Analysis · Customer Segmentation · Retention & Churn · Forecasting · Anomaly Detection · Unit Economics
+- 🏗️ **Data Engineering:** Data Modeling & Star Schema · ETL / ELT · Medallion Architecture · Semantic Layer · Change Data Capture · Source-to-Target Mapping · Stored Procedures
+- ✅ **Data Quality:** Data Validation · Data Contracts · Observability & SLAs · Profiling & Cleansing · Governance & Privacy (GDPR) · Master Data · Row-Level Security
+- 💼 **Domains:** Finance (GL Reconciliation, AP Audit, Credit Risk) · SaaS Metrics (ARR, NRR) · Ad Spend & Billing · CRM Analytics · Inventory Optimization · Asset Maintenance · Process Mining
+- 🤖 **AI:** AI Agents for Data Quality · LLM Text Classification · Prompt Engineering
+- 🤝 **Business:** Requirements Gathering · Stakeholder Management · Mentoring
 
 ### 🚀 My recent projects
 
